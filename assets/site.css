@@ -261,3 +261,18 @@ footer.site a { color: var(--ink-2); }
   .t-maze { --app: #7b8cff; }
   .t-kavra { --app: #a98bff; }
 }
+
+/* Kavra AI: temsili sohbet kartı */
+.kavra-stage { background:
+  radial-gradient(120% 90% at 0% 0%, #ff6fb1 0%, transparent 55%),
+  radial-gradient(120% 90% at 100% 100%, #38d6ff 0%, transparent 50%),
+  linear-gradient(135deg, #6d5cff, #c25cff); padding: 28px; }
+.kv-card { width: min(100%, 340px); background: rgba(255,255,255,.96); color: #1b1813; border-radius: 18px;
+  padding: 16px; display: grid; gap: 10px; box-shadow: 0 24px 50px -24px rgba(0,0,0,.55); font-size: 14.5px; line-height: 1.5; }
+.kv-row { padding: 10px 12px; border-radius: 14px; }
+.kv-user { justify-self: end; background: #6d5cff; color: #fff; border-bottom-right-radius: 4px; max-width: 85%; }
+.kv-ai { background: #f1edff; border-bottom-left-radius: 4px; }
+.kv-ai b { color: #6d3fd6; }
+.kv-chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.kv-chips span { font: 600 11px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase;
+  padding: 7px 9px; border-radius: 999px; background: #1b1813; color: #fff; }
