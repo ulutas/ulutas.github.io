@@ -256,10 +256,12 @@ footer.site a { color: var(--ink-2); }
 .t-revela { --app: #a8631c; }
 .t-maze { --app: #3346d3; }
 .t-kavra { --app: #6d3fd6; }
+.t-ayaz { --app: #1f66c7; }
 @media (prefers-color-scheme: dark) {
   .t-revela { --app: #e8a954; }
   .t-maze { --app: #7b8cff; }
   .t-kavra { --app: #a98bff; }
+  .t-ayaz { --app: #6fb4ff; }
 }
 
 /* Kavra AI: temsili sohbet kartı */
@@ -276,3 +278,6 @@ footer.site a { color: var(--ink-2); }
 .kv-chips { display: flex; flex-wrap: wrap; gap: 6px; }
 .kv-chips span { font: 600 11px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase;
   padding: 7px 9px; border-radius: 999px; background: #1b1813; color: #fff; }
+
+/* Frost Line: oyunun kapak görseli */
+.ayaz-stage { min-height: 320px; background: #2b62b8 url("ayaz-cover.jpg") center 38% / cover; }
